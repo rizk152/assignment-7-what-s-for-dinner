@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff7e8;
+    color: #172f4d;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    background-color: #0e2440;
+    padding: 12px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #ffad43;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.links {
+    display: flex;
+    gap: 10px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    padding: 7px 12px;
+    border-radius: 20px;
+}
+
+.links a:hover {
+    background-color: #f49322;
+}
+
+.header {
+    background-color: #142f50;
+    color: white;
+    padding: 20px 7%;
+    min-height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-radius: 0 0 22px 22px;
+}
+
+.header h1 {
+    text-align: center;
+    font-size: clamp(25px, 4vw, 42px);
+}
+
+.header h1 span {
+    color: #ff9a25;
+}
+
+.header > span {
+    color: #ffad43;
+    font-size: 35px;
+}
+
+.container {
+    width: min(760px, 92%);
+    margin: 28px auto 40px;
+}
+
+.recipe {
+    background-color: white;
+    border: 1px solid #f1e4d0;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(54, 42, 23, 0.12);
+}
+
+.meal-image {
+    height: 260px;
+    margin: 16px 16px 0;
+    border-radius: 15px;
+    background-color: #f5d9ae;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-size: 90px;
+}
+
+.meal-image img,
+.meal-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.recipe-info {
+    padding: 22px 30px 28px;
+}
+
+.subtitle {
+    color: #e78b20;
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 7px;
+}
+
+.recipe-info h2 {
+    text-align: center;
+    font-size: clamp(25px, 4vw, 32px);
+    margin-bottom: 8px;
+}
+
+.description {
+    color: #68778a;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+.recipe-info h3 {
+    width: fit-content;
+    color: white;
+    background-color: #173858;
+    padding: 9px 15px;
+    margin: 18px 0 12px;
+    border-radius: 9px;
+    font-size: 17px;
+}
+
+#ingredients {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 9px 24px;
+    padding: 0 12px;
+    list-style: none;
+}
+
+#ingredients li::before {
+    content: "•";
+    color: #f29424;
+    font-size: 22px;
+    margin-right: 10px;
+}
+
+#steps {
+    padding-left: 28px;
+    line-height: 1.8;
+}
+
+#steps li {
+    padding-left: 4px;
+}
+
+#steps li::marker {
+    color: #ed9225;
+    font-weight: bold;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+#mealTime {
+    color: #637184;
+    font-size: 14px;
+}
+
+button {
+    border: none;
+    border-radius: 30px;
+    padding: 14px 25px;
+    background-color: #f49322;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e78316;
+}
+
+.note {
+    margin-top: 17px;
+    color: #8a795f;
+    text-align: center;
+    font-size: 13px;
+}
+
+.extra-section {
+    margin-top: 30px;
+}
+
+.extra-section h2 {
+    margin-bottom: 12px;
+}
+
+.extra-section p {
+    color: #4a5a70;
+    line-height: 1.6;
+}
+
+.meals-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 14px;
+}
+
+.meal-card {
+    overflow: hidden;
+    padding: 0;
+    border-radius: 14px;
+    background-color: white;
+    color: #172f4d;
+    border: 1px solid #f1e4d0;
+    font-size: 15px;
+}
+
+.meal-card:hover {
+    background-color: white;
+}
+
+.meal-photo {
+    height: 120px;
+    background-color: #f8e9d2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    overflow: hidden;
+}
+
+.meal-card span {
+    display: block;
+    padding: 10px 8px 12px;
+}
+
+@media (max-width: 520px) {
+    .navbar {
+        padding: 10px 4%;
+    }
+
+    .links {
+        gap: 2px;
+    }
+
+    .links a {
+        padding: 6px 8px;
+        font-size: 13px;
+    }
+
+    .header {
+        min-height: 82px;
+        padding: 15px 5%;
+    }
+
+    .header > span {
+        font-size: 27px;
+    }
+
+    .recipe-info {
+        padding: 20px 18px 24px;
+    }
+
+    .meal-image {
+        height: 210px;
+    }
+
+    #ingredients {
+        grid-template-columns: 1fr;
+        gap: 7px;
+    }
+
+    .bottom {
+        flex-direction: column;
+    }
+
+    .bottom button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#home" class="logo">🍽 Dinner</a>
+        <div class="links">
+            <a href="#home">Tonight</a>
+            <a href="#meals">All Meals</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <header class="header">
+        <span>♨</span>
+        <h1>What's for <span>Dinner?</span></h1>
+        <span>♨</span>
+    </header>
+
+    <main class="container">
+        <section class="recipe" id="home">
+            <div class="meal-image" id="mealImage">🍗</div>
+
+            <div class="recipe-info">
+                <p class="subtitle">TONIGHT'S SUGGESTION</p>
+                <h2 id="mealName"></h2>
+                <p id="mealDescription" class="description"></p>
+
+                <h3>🛒 Ingredients</h3>
+                <ul id="ingredients"></ul>
+
+                <h3>👨‍🍳 Cooking Steps</h3>
+                <ol id="steps"></ol>
+
+                <div class="bottom">
+                    <span id="mealTime">⏱</span>
+                    <button id="surpriseButton">🎲 Surprise Me</button>
+                </div>
+            </div>
+        </section>
+
+        <p class="note">Not sure what to eat? Let us choose for you!</p>
+
+        <section class="extra-section" id="meals">
+            <h2>All Meals</h2>
+            <div class="meals-list" id="mealsList"></div>
+        </section>
+
+        <section class="extra-section" id="about">
+            <h2>About</h2>
+            <p>This website helps you choose what to eat. Click the button to get a random meal, or choose one from the meals list.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
